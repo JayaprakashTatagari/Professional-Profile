@@ -79,7 +79,7 @@ I'm a **Microsoft 365 Developer** specializing in building **AI-powered, enterpr
 
 - 💼 LinkedIn: https://www.linkedin.com/in/jayaprakashtatagari/  
 - 📧 Email: jayaprakash.tatagari@devwork365.com  
-- 🌐 Portfolio: *Coming soon*  
+- 🌐 Portfolio: https://github.com/JayaprakashTatagari
 
 ---
 
