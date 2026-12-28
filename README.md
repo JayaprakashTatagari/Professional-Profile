@@ -85,6 +85,6 @@ I'm a **Microsoft 365 Developer** specializing in building **AI-powered, enterpr
 
 ## ⚡ Fun Fact
 
-> In 2026, developers don’t just build apps…  
+> In 2027, developers don’t just build apps…  
 > We build **intelligent teammates inside Microsoft 365** 🤖✨
 ``
